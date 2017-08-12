@@ -3,7 +3,6 @@
 * Create multi-client TCP server applications.
 * Support for secure server creations: SSL, TLS.
 * Support for thread per client (multi-threaded) - Blocking Mode.
-* Support for non-blocking input output - Non-Blocking Mode.
 * Clear separation of server, protocol and authentication logic.
 * Remote administration support: QSAdminServer (With support plugable application commands).
 * Command Shell for local administration of server.
